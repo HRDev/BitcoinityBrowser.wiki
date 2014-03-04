@@ -1,4 +1,4 @@
-Welcome to the BitcoinityBrowser wiki!
+## Welcome to the ### BitcoinityBrowser wiki!
 
 Is a realy simple Browser App for http://bitcoinity.org/markets
 
@@ -9,4 +9,6 @@ only Android Version available
    - Side reload
    - Share side with friends
    - OpenSource and free
+
+# In Future:
    - Start values(currency,market) coming soon.
