@@ -2,15 +2,23 @@
 
 Is a realy simple Browser App for http://bitcoinity.org/markets
 
-only Android Version available
 
-   - min. 4,8''/10,2cm Display
+   - No Statusbar
    - Landscape Mode
+   - Turn Screen NO Off
    - Side reload
-   - Share side with friends
-   - OpenSource and free
+   - Share Sidelink with Friends
+   - OpenSource and Free 
+   - min. 4,8"/10,2cm Display
 
 ### In Future:
-   - Start values(currency,market) coming soon.
+   - Start values(currency,market) coming soon
 
-![Screenshot Samsung Galaxy S3](http://s14.directupload.net/images/140304/75xkw9fx.png)
+![](http://s14.directupload.net/images/140304/75xkw9fx.png)
+Screenshot Samsung Galaxy S3
+
+![](http://s14.directupload.net/images/140305/95vo9ib3.png)
+Screenshot Samsung Galaxy S3
+
+![](http://s1.directupload.net/images/140305/exvwvrwn.png)
+Screenshot Samsung Galaxy S3
