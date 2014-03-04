@@ -12,3 +12,5 @@ only Android Version available
 
 ### In Future:
    - Start values(currency,market) coming soon.
+
+![Screenshot Samsung Galaxy S3](http://s14.directupload.net/images/140304/75xkw9fx.png)
