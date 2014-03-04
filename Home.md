@@ -1,4 +1,5 @@
-## Welcome to the ### BitcoinityBrowser wiki!
+## Welcome to the 
+### BitcoinityBrowser wiki!
 
 Is a realy simple Browser App for http://bitcoinity.org/markets
 
