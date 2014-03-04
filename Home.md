@@ -8,7 +8,5 @@ only Android Version available
    - Landscape Mode
    - Side reload
    - Share side with friends
-
    - OpenSource and free
-
    - Start values(currency,market) coming soon.
