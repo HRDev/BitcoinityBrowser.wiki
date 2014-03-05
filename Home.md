@@ -24,9 +24,11 @@ Screenshot Samsung Galaxy S3
 
 ![](http://s1.directupload.net/images/140305/exvwvrwn.png)
 Screenshot Samsung Galaxy S3
+--------------------------------------------------------------------------------------------------------
+
 
 ## Donation:
-When you like this Project donate for more free developments.
+When you like this Project than donate you support more free developments.
 Thanks.
 ### Bitcoin Address
 1EturDm1oDM2Kmk93goQfTLwo8rAjbGV5N 
