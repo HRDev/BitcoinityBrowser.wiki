@@ -1,4 +1,4 @@
-### Welcome to the BitcoinityBrowser wiki!
+# BitcoinityBrowser 
 
 Is a realy simple Browser App for http://bitcoinity.org/markets
 
@@ -11,10 +11,10 @@ Is a realy simple Browser App for http://bitcoinity.org/markets
 * OpenSource and Free
 * min. 4,8"/10,2cm Display (optimized for Samsung Galaxy S3 and Tablets)
 
-### In Future:
+## In Future:
    - Start values(currency,market) coming soon
 
-### Screenshots:
+## Screenshots:
 
 ![](http://s14.directupload.net/images/140304/75xkw9fx.png)
 Screenshot Samsung Galaxy S3
@@ -25,8 +25,9 @@ Screenshot Samsung Galaxy S3
 ![](http://s1.directupload.net/images/140305/exvwvrwn.png)
 Screenshot Samsung Galaxy S3
 
-### Donation:
-
+## Donation:
+When you like this Project donate for more free developments.
+Thanks.
 ### Bitcoin Address
 1EturDm1oDM2Kmk93goQfTLwo8rAjbGV5N 
 
