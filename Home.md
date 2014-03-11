@@ -31,8 +31,7 @@ Screenshot Samsung Galaxy S3
 
 
 ## Donation:
-When you like this Project than donate you support more free developments.
-Thanks.
+When you like this Project show it with donation. Thanks.
 ### Bitcoin Address
 1EturDm1oDM2Kmk93goQfTLwo8rAjbGV5N 
 
