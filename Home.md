@@ -26,7 +26,7 @@ Screenshot Samsung Galaxy S3
 Screenshot Samsung Galaxy S3
 
 ## Download 
-[BitcoinityBrowser](https://www.dropbox.com/s/ra7qdvs7zkmxlju/BitcoinityView.apk)
+[BitcoinityBrowser](https://www.dropbox.com/s/9ib9gmxut4lgl66/BitcoinityBrowser.apk)
 --------------------------------------------------------------------------------------------------------
 
 
