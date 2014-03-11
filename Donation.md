@@ -1,5 +1,3 @@
-
-## Donation:
 When you like this Project than donate you support more free developments.
 Thanks.
 ### Bitcoin Address
