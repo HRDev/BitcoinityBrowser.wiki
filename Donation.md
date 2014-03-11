@@ -1,4 +1,4 @@
-When you like this Project than donate you support more free developments.
+When you like this Project show it with donation.
 Thanks.
 ### Bitcoin Address
 1EturDm1oDM2Kmk93goQfTLwo8rAjbGV5N 
