@@ -25,8 +25,8 @@ Screenshot Samsung Galaxy S3
 ![](http://s1.directupload.net/images/140305/exvwvrwn.png)
 Screenshot Samsung Galaxy S3
 
-## Download 
-[BitcoinityBrowser](https://www.dropbox.com/s/9ib9gmxut4lgl66/BitcoinityBrowser.apk)
+## Last Stable Version:
+[Download BitcoinityBrowser.apk](https://www.dropbox.com/s/9ib9gmxut4lgl66/BitcoinityBrowser.apk) 
 --------------------------------------------------------------------------------------------------------
 
 
