@@ -1,12 +1,12 @@
 # BitcoinityBrowser 
 
-Is a realy simple Browser App for http://bitcoinity.org/markets
+It is a really simple Browser App for http://bitcoinity.org/markets
 
 * no statusbar 
 * Landscape mode
 * turn screen NO off
-* side reload
-* share sidelink with friends
+* page reload
+* share pagelink with friends
 * multilingual german/english
 * OpenSource and free
 * min. 4,8"/10,2cm Display (optimized for Samsung Galaxy S3 and Tablets)
