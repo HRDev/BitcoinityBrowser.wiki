@@ -2,7 +2,7 @@
 
 It is a really simple Browser App for http://bitcoinity.org/markets
 
-* no statusbar 
+* no statusbar
 * Landscape mode
 * turn screen NO off
 * page reload
